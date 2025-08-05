@@ -1,0 +1,4 @@
+void RunTestApp()
+{
+    IsInTradeDay();
+}
