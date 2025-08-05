@@ -35,3 +35,10 @@ bool IsHasDirection(int shift,bool isBullish)
     }
     return result;
 }
+double myAsk(){
+    return SymbolInfoDouble(_Symbol, SYMBOL_ASK);
+}
+double myBid(){
+    
+    return SymbolInfoDouble(_Symbol, SYMBOL_BID);
+}
